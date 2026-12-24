@@ -1,6 +1,6 @@
 {
   "name": "@adamhl8/getbook",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Turn the .acsm file of an ebook you bought into a DRM-free epub",
   "keywords": [
     "acsm",

@@ -1,0 +1,5 @@
+export const ADEPT_NAMESPACE = "http://ns.adobe.com/adept"
+export const DC_NAMESPACE = "http://purl.org/dc/elements/1.1/"
+export const ENCRYPTION_NAMESPACE = "http://www.w3.org/2001/04/xmlenc#"
+export const CONTAINER_NAMESPACE = "urn:oasis:names:tc:opendocument:xmlns:container"
+export const OPF_NAMESPACE = "http://www.idpf.org/2007/opf"
